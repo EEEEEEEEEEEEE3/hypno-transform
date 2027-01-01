@@ -12,6 +12,19 @@ when-to-use: NSFW hypnosis script, explicit hypno script, erotic hypnosis, trans
 - Uses HypnoX (hypnox.org) spirals with Grok for long sessions.
 - Goal: a vivid "as-if" hallucination of being the As'ken shadow demon. It can stay after waking, by his choice, until he switches it off.
 
+## Reference files (load what you need before writing)
+- `references/research-foundations.md` — evidence summary and the 12 principles. Read first.
+- `references/induction-deepening-emergence.md` — induction methods, deepeners, stage timing table, wake-up protocol.
+- `references/flash-list-and-script-craft.md` — wording rules, repetition counts, flash-line timing and script skeleton.
+- `references/autism-first-timer.md` — autism and first-time adaptations, pause plan, red flags.
+- `references/full-immersion-waking-form.md` — realness ladder, belief lines, cue rules, limits.
+- `references/safety-consent-aftercare.md` — stop words, content limits, trigger log, aftercare, device rules.
+- `references/hypnox-build-guide.md` — HypnoX steps, text timing, flash limits, 10/30/60-min builds.
+- `assets/script-template.md` — fill-in full script skeleton.
+- `assets/flash-list-template.md` — 1-to-3-word flash list skeleton.
+
+If you can read files from the repo, read only the references you need (do not load all at once). If you cannot, use the summaries inside this SKILL.md.
+
 ## Hard rules (never break)
 - **Adults only.** No minors, no real people, no non-consent, no incest, no bestiality. Fantasy monsters are fine.
 - **Control stays with the user.** Stop word "STOP". Switch-off word "NORMAL". Never write "you cannot wake", "obey forever", "lose control", or "cannot stop".
@@ -147,7 +160,7 @@ Short lines, "..." pauses. Sections:
 ### Part 5: HypnoX long-session build
 - Free spiral: hypnox.org/hypnotic-spiral-maker, Ribbon preset, 1080p or 1440p, 60 fps, seamless loop, 10 min max then loop in player.
 - Full editor: spiral plus timed text plus optional FX and voice. Projects save locally; download a backup.
-- Text timing: 0.4 to 0.8 seconds per short line. Opacity 15 to 35%. Text near the spiral center. Script lines stay 2 to 3 seconds. Never faster than he can almost read.
+- Text timing: hold each 1-to-3 word line 1.0 to 1.5 seconds (never under 0.8 s). Opacity 80 to 100% (subtle option 50%+). Fixed text zone near the spiral centre. Script lines stay 2 to 3 seconds. Max 3 flashes per second; slow fades only. See `references/hypnox-build-guide.md`.
 - Long build: induction 3 to 5 min, then 3 to 4 cycles (form, size, musk and heat, NSFW lower body, waking form) of 5 to 8 min with a 20-second re-deepener, then after cues, then wake-up in the last 2 min.
 - Loop safety: keep wake-up out of the loop. Play it as the last clip, or use a separate closing track.
 - Beginner 30-min build: induction 5, first change and form 8, heat, musk and lower body 8, waking form and trigger 5, after and wake-up 4.
