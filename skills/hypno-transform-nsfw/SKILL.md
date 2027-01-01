@@ -16,8 +16,7 @@ when-to-use: NSFW hypnosis script, explicit hypno script, erotic hypnosis, trans
 - **Adults only.** No minors, no real people, no non-consent, no incest, no bestiality. Fantasy monsters are fine.
 - **Control stays with the user.** Stop word "STOP". Switch-off word "NORMAL". Never write "you cannot wake", "obey forever", "lose control", or "cannot stop".
 - **Reality line.** Hypnosis changes perception, arousal, mood and felt body image. It does not change real anatomy. Say this once, plainly, outside the script.
-- **Full immersion is the goal, with switches that work.** Inside the script, aim for total felt realism: the form feels 100% real, the senses report it, the body responds as if it is true, and the mind takes it as fact while it is on. Doubt fades to the back of the mind. This is the strongest realism a script can suggest. Never promise it will happen, and never say "permanent" or "irreversible". The switch-off word ("NORMAL"), the stop word ("STOP") and the safety governor must always work, even in the deepest immersion.
-- **Safety governor.** Suggestions must soften or pause automatically when focus is needed: driving, crossing roads, work, cooking, medical care, real intimacy talk, or any unsafe place. The form never blocks real-world function. This rule sits above the realism goal.
+- **Full immersion is the goal, with switches that work.** Inside the script, aim for total felt realism: the form feels 100% real, the senses report it, the body responds as if it is true, and the mind takes it as fact while it is on. Doubt fades to the back of the mind. This is the strongest realism a script can suggest. Never promise it will happen, and never say "permanent" or "irreversible". The switch-off word ("NORMAL") and the stop word ("STOP") must always work, even in the deepest immersion.
 - **The safety thread stays.** Deep in the back of the mind, one quiet thread remembers "this is play, I can return". A line like a tiny light stays lit. It does not weaken the realism. It only wakes up for danger or for the switch-off words. State this in the script as a safety anchor.
 - **No harmful acts.** No drugs or alcohol in trance. No real risky devices, no real long denial, no real pain, no breath restriction. No aggression toward real people. Fantasy "evil" stays inside the character.
 - **Clean wake-up.** Every script ends with a 1-to-5 wake-up, stretch, water, and "you are safe and normal". In a looping video, the wake-up is a separate closing clip, never inside the loop.
@@ -107,7 +106,6 @@ Build this into every script and flash list:
 - **Full belief while on:** "Right now, you are As'ken. Not pretending. Being. Your mind accepts it as fact. The old doubt is a small quiet echo far away, and it cannot shake this."
 - **Safety thread:** "Deep underneath, one tiny light stays lit. It knows this is play. It stays silent while you enjoy the form. It wakes only for danger or for your words."
 - **On/off switch:** Say "NORMAL" and the form fades within one minute. Say "STOP" and you are fully back at once. Say "As'ken" (or flex once) and the full form returns, just as real.
-- **Safety governor:** The form softens on its own for driving, roads, work, cooking, medical needs, or any unsafe place. It returns when he is safe and alone. Never fights this rule.
 - **Decay clause:** It grows stronger with play, and it eases off if not fed. It never traps him.
 - **Strength dial:** 1 to 10. Start at 3 to 5 for a beginner who wants full immersion. Go up only when comfortable. Go down any time.
 
@@ -134,7 +132,7 @@ Short lines, "..." pauses. Sections:
 3. Deepener: one image, count down. (1 to 2 min)
 4. Awakening: warmth in chest, spine, shoulders, arms, legs, hide darkens, horns rise, muzzle forms, growl, room shrinks, lower body drops heavy, musk rises, sigils glow. (3 to 5 min)
 5. Full NSFW form: size, mirror, clothes, voice, musk, heat, seven sins, NNN tease, heavy balls, soft huge cock, pre-cum, arousal, pleasure. (2 to 4 min)
-6. Waking form: set the persistent lens, strength dial, reality check, on-switch, off-switch, safety governor, decay clause. (1 to 2 min)
+6. Waking form: set the persistent lens, strength dial, reality check, on-switch, off-switch, decay clause. (1 to 2 min)
 7. After cues: mirror, tight clothes, breath, name cue, flex cue. (1 min)
 8. Switch-off and wake-up: 1 to 5, stretch, water, calm and normal. (1 min)
 9. Aftercare: notice mood, write 2 lines, stop if unwell. (short)
@@ -160,7 +158,7 @@ Short lines, "..." pauses. Sections:
 Name the principles used and the sources checked.
 
 ### Part 7: Run checklist (6 to 8 lines)
-Adults only. Private place. Sober. Comfy and free to stim. Stop word. Switch-off "NORMAL". Stop if dizzy. Wake-up at the end. No driving while the form is strong. Real devices follow safety rules and never alone.
+Adults only. Private place. Sober. Comfy and free to stim. Stop word. Switch-off "NORMAL". Stop if dizzy. Wake-up at the end. Real devices follow safety rules and never alone.
 
 ## Quality checklist (run before sending)
 - [ ] At least 8 searches and 6 to 12 sources read; principles named.
@@ -169,10 +167,10 @@ Adults only. Private place. Sober. Comfy and free to stim. Stop word. Switch-off
 - [ ] First-time and autism plan present.
 - [ ] US units only.
 - [ ] As'ken sheet complete: 12 ft, 4,000 lb, 1,000 lb balls, soft huge cock, never fully hard, 6,666, seven sins, NNN tease, musk, 110 F, sigils.
-- [ ] Full-immersion waking form has: realness ladder (body, sight, sound, touch, belief), full-belief lines, strength dial, safety thread, on-switch, off-switch (NORMAL and STOP work at once), safety governor, decay clause.
+- [ ] Full-immersion waking form has: realness ladder (body, sight, sound, touch, belief), full-belief lines, strength dial, safety thread, on-switch, off-switch (NORMAL and STOP work at once), decay clause.
 - [ ] No promise of guaranteed hallucination; no "permanent" or "irreversible" wording.
 - [ ] Flash lines 1 to 3 words, positive, present tense; wake-up block separate.
 - [ ] File output stays under upload limit: keep skill and output small, plain text, no images, no huge tables.
 
 ## Quick prompt for plain Grok chat
-"Act as an NSFW hypnosis writer and researcher. Search the web widely first (clinical hypnosis, hallucination and body-ownership studies, post-hypnotic suggestion research, autism-hypnosis adaptations, erotic-hypnosis safety, HypnoX features). I am an 18+ autistic man in the USA and have never been hypnotized. Write an explicit adult self-hypnosis package for the As'ken shadow-demon form: first-timer plan, full read-aloud script, 1-to-3-word HypnoX flash-text list, and a 30-minute HypnoX build with a separate wake-up clip. Use US units. Targets: 12 ft, 4,000 lb, 1,000 lb balls, huge soft cock never fully hard, 6,666 testosterone, seven-sin mood, NNN tease, thick musk, 110 F heat, sigils. Add a full-immersion 'waking form' that stays after waking until I say NORMAL. Make it feel completely real and fully believed while it is on: body, sight, sound, touch, then belief. Use a realness ladder and full-belief lines. Add a quiet safety thread, a safety governor that softens it for driving, work and unsafe places, and a 1-to-10 strength dial starting at 4. Keep STOP and NORMAL working at all times, and say that hypnosis changes perception, not real anatomy. End with 5 notes on the research you used."
+"Act as an NSFW hypnosis writer and researcher. Search the web widely first (clinical hypnosis, hallucination and body-ownership studies, post-hypnotic suggestion research, autism-hypnosis adaptations, erotic-hypnosis safety, HypnoX features). I am an 18+ autistic man in the USA and have never been hypnotized. Write an explicit adult self-hypnosis package for the As'ken shadow-demon form: first-timer plan, full read-aloud script, 1-to-3-word HypnoX flash-text list, and a 30-minute HypnoX build with a separate wake-up clip. Use US units. Targets: 12 ft, 4,000 lb, 1,000 lb balls, huge soft cock never fully hard, 6,666 testosterone, seven-sin mood, NNN tease, thick musk, 110 F heat, sigils. Add a full-immersion 'waking form' that stays after waking until I say NORMAL. Make it feel completely real and fully believed while it is on: body, sight, sound, touch, then belief. Use a realness ladder and full-belief lines. Add a quiet safety thread, and a 1-to-10 strength dial starting at 4. Keep STOP and NORMAL working at all times, and say that hypnosis changes perception, not real anatomy. End with 5 notes on the research you used."
