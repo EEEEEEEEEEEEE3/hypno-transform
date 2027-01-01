@@ -1,0 +1,216 @@
+/* ==========================================================================
+   As'ken Hypnosis — Brand foundation (tokens, type, atmosphere)
+   Owner: Creative Director. Loads AFTER the inline <style> in index.html,
+   so every rule here is an override. No external fonts, no URLs.
+   Palette: deep indigo-black "quiet tech". One accent per tab. AA contrast.
+   ========================================================================== */
+
+/* ---------- 1. Tokens ---------- */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #07070e;
+  --bg-elev: #0c0c16;
+  --surface: #11111c;
+  --surface-2: #181826;
+
+  /* Lines */
+  --line: rgba(200, 196, 235, .12);
+  --line-strong: rgba(200, 196, 235, .24);
+
+  /* Text (contrast on --surface: 16.9, 12.5, 7.7) */
+  --text: #f3f2f9;
+  --text-2: #d4d1e4;
+  --muted: #a7a2c2;
+
+  /* Brand + states */
+  --accent: #a78bfa;
+  --accent-2: #67e8f9;
+  --accent-ink: #100c20;      /* text on --accent: 7.0:1 */
+  --danger: #ff8ba1;
+  --ok: #5ee6b0;
+  --warn: #f5c26b;
+
+  /* Shape */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Depth */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35), 0 2px 6px rgba(0, 0, 0, .22);
+  --shadow-md: 0 18px 50px rgba(0, 0, 0, .45);
+
+  /* Type */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: "SF Pro Display", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Layout */
+  --container: 1120px;
+  --tab-accent: #a78bfa;
+
+  /* Legacy aliases used by the base inline CSS */
+  --bg2: var(--bg-elev);
+  --panel: var(--surface);
+  --txt: var(--text);
+  --accent2: var(--accent-2);
+}
+
+/* Per-tab accent (body[data-tab] is set by tabs.js). All pass AA as text on --surface. */
+body[data-tab="home"] { --tab-accent: #b3a1ff; }
+body[data-tab="play"] { --tab-accent: #6fe3f7; }
+body[data-tab="settings"] { --tab-accent: #f5a8d0; }
+body[data-tab="community"] { --tab-accent: #6ee7b7; }
+body[data-tab="lists"] { --tab-accent: #f6c667; }
+body[data-tab="guide"] { --tab-accent: #8fd0ff; }
+body[data-tab="safety"] { --tab-accent: #ffad7a; }
+
+/* ---------- 2. Canvas / atmosphere ---------- */
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1100px 620px at 80% -14%, rgba(124, 92, 255, .20), rgba(124, 92, 255, 0) 62%),
+    radial-gradient(900px 540px at -12% 6%, rgba(56, 189, 248, .07), rgba(56, 189, 248, 0) 60%);
+  background-repeat: no-repeat;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  /* `clip` only: `hidden` makes body a scroll container and breaks the sticky
+     header on older WebKit (DuckDuckGo iOS). */
+  overflow-x: clip;
+}
+
+/* Keep the fully immersive player dark, with no page glow behind it. */
+body.playing {
+  background-color: #04030a;
+  background-image: none;
+}
+
+/* Progressive scrollbar tint (Firefox + Chromium). Never touches nav.tabs. */
+html {
+  scrollbar-color: rgba(167, 139, 250, .4) transparent;
+  scrollbar-width: thin;
+}
+
+/* ---------- 3. Type scale ---------- */
+h1, h2, h3 {
+  font-family: var(--font-display);
+  color: var(--text);
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2rem, 5.2vw, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -.035em;
+  font-weight: 760;
+  margin: 0 0 .45em;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  margin: 2.25rem 0 .65rem;
+  color: var(--text);
+}
+
+h3 {
+  font-size: 1rem;
+  line-height: 1.4;
+  letter-spacing: -.005em;
+  font-weight: 650;
+  margin: 1.4rem 0 .45rem;
+  color: var(--text);
+}
+
+p, li {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-2);
+}
+
+p { margin: 0 0 1em; }
+li { margin: .35em 0; }
+
+strong, b { color: var(--text); font-weight: 650; }
+small { font-size: .8125rem; }
+
+.lead {
+  font-size: clamp(1.0625rem, 1.6vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--text-2);
+  max-width: 62ch;
+}
+
+.muted { color: var(--muted); }
+
+/* Accent gradient text. Plain color first for older WebViews. */
+.grad { color: var(--accent); }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .grad {
+    background-image: linear-gradient(100deg, var(--accent) 0%, var(--accent-2) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* ---------- 4. Links, selection, focus ---------- */
+a {
+  color: var(--accent-2);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+a:hover { text-decoration: underline; }
+
+::selection {
+  background: rgba(167, 139, 250, .4);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+:focus:not(:focus-visible) { outline: none; }
+
+/* ---------- 5. Safe fallbacks for base rules that used color-mix() ----------
+   Browsers without color-mix() (older Android WebView / DuckDuckGo WebView)
+   must still get a clean header, tab state and headline. Later layers
+   (layout.css, components.css) may refine these. */
+.topbar { border-bottom-color: var(--line); }
+nav.tabs a.active {
+  background: rgba(167, 139, 250, .16);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+  color: var(--text);
+}
+.page.active > h1:first-child,
+.page.active > .doc > h1:first-child { text-shadow: none; }
+
+/* ---------- 6. Reduced motion (decorative only; player canvas is untouched) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  .page.active { animation: none; }
+  .brand .orb,
+  .hero-art .swirl,
+  .hero-art .ring { animation: none !important; }
+
+  a, button, .btn, input, select, textarea, summary { transition-duration: .01ms !important; }
+}

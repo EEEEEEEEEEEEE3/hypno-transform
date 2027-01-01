@@ -1,0 +1,138 @@
+/* As'ken Hypnosis — VR mode overlay (phone-in-headset split screen).
+ * Loads after the base CSS and design layers. No external URLs or fonts.
+ * z-index 90 sits above the full-screen player (70) and below dialogs (100+).
+ */
+
+.vr-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: #04030a;
+  color: var(--text, #f3f2f9);
+  font-family: var(--font-sans, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif);
+  overscroll-behavior: contain;
+}
+.vr-overlay.hidden { display: none !important; }
+.vr-overlay:fullscreen { width: 100vw; height: 100vh; }
+.vr-overlay:-webkit-full-screen { width: 100vw; height: 100vh; }
+
+.vr-setup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.vr-setup.hidden { display: none !important; }
+
+.vr-card {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 26px 24px;
+  border: 1px solid var(--line-strong, rgba(200, 196, 235, .24));
+  border-radius: var(--radius-lg, 24px);
+  background: var(--surface, #11111c);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .6);
+  text-align: left;
+}
+.vr-card h2 {
+  margin: 12px 0 10px;
+  color: var(--text, #f3f2f9);
+  font-size: clamp(22px, 4vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -.02em;
+}
+.vr-card p {
+  margin: 0 0 10px;
+  color: var(--text-2, #d4d1e4);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.vr-list {
+  margin: 10px 0 12px;
+  padding-left: 20px;
+}
+.vr-list li {
+  margin: 4px 0;
+  color: var(--text-2, #d4d1e4);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.vr-warn {
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 173, 122, .4);
+  border-radius: 12px;
+  background: rgba(60, 32, 18, .35);
+  color: #ffd9c4;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.vr-warn b { color: #fff3ea; }
+.vr-note { color: var(--muted, #a7a2c2); font-size: 12.5px; }
+.vr-card .rowbtns { margin-top: 16px; }
+.vr-card .badge { margin-bottom: 0; }
+
+.vr-stereo {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: stretch;
+  background: #04030a;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.vr-stereo.hidden { display: none !important; }
+.vr-stereo canvas {
+  display: block;
+  flex: 1 1 50%;
+  width: 50%;
+  height: 100%;
+  min-width: 0;
+  background: #04030a;
+}
+.vr-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: rgba(255, 255, 255, .07);
+  pointer-events: none;
+}
+
+body.vr-on { overflow: hidden; }
+
+@media (max-width: 700px) {
+  .vr-card { padding: 22px 18px; }
+  .vr-card .rowbtns .btn { flex: 1 1 auto; text-align: center; }
+}
+
+/* Short landscape phones: keep the whole setup card and Enter VR on screen. */
+@media (max-height: 540px) {
+  .vr-setup { align-items: flex-start; padding: 10px 16px; }
+  .vr-card { max-width: 720px; margin: 0 auto; padding: 14px 18px; }
+  .vr-card h2 { margin: 6px 0 6px; font-size: 20px; }
+  .vr-card p { margin-bottom: 6px; font-size: 12.5px; line-height: 1.5; }
+  .vr-list { margin: 6px 0 8px; }
+  .vr-list li { margin: 2px 0; font-size: 12.5px; line-height: 1.4; }
+  .vr-warn { padding: 7px 10px; font-size: 12px; line-height: 1.45; }
+  .vr-note { font-size: 11.5px; }
+  .vr-card .rowbtns { margin-top: 8px; }
+  .vr-card .btn.big { padding: 10px 16px; min-height: 44px; }
+}

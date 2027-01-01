@@ -1,0 +1,309 @@
+/* ==========================================================================
+   As'ken Hypnosis — Accessibility layer (override stylesheet, loaded last).
+   Owner: Accessibility Designer.
+   - Visible keyboard focus, skip link, screen-reader helper.
+   - Touch targets of 44 x 44 px on phones and touch screens.
+   - Reduced-motion and higher-contrast preferences.
+   Uses tokens from tokens.css with safe fallbacks. Plain rgba only. No URLs.
+   Never hides the hypnosis canvas/player; only decorative CSS motion stops.
+   ========================================================================== */
+
+/* ---------- Utilities ---------- */
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Keep anything explicitly hidden hidden, even if a later rule sets display. */
+.hidden,
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- Skip link (injected by js/a11y.js) ---------- */
+a.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 2px solid var(--accent-2, #67e8f9);
+  border-radius: var(--radius-sm, 10px);
+  background: #0c0c16;
+  color: #ffffff;
+  font: 600 14px/1.2 var(--font-sans, system-ui, -apple-system, "Segoe UI", sans-serif);
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .6);
+  transform: translateY(-250%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .15s ease, opacity .15s ease;
+}
+
+a.skip-link:focus,
+a.skip-link:focus-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* The 18+ gate must never be bypassed by the skip link. */
+html.agelock .skip-link { display: none !important; }
+
+/* Fallback ring for browsers without :focus-visible (class set by compat.js). */
+html.no-focusvisible :focus {
+  outline: 3px solid var(--accent-2, #67e8f9) !important;
+  outline-offset: 2px;
+}
+
+/* ---------- Keyboard focus rings ---------- */
+:focus-visible {
+  outline: 3px solid var(--accent-2, #67e8f9);
+  outline-offset: 2px;
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+nav.tabs a:focus-visible,
+.preset-card:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--accent-2, #67e8f9);
+  outline-offset: 2px;
+}
+
+/* Buttons keep their own shape; the ring sits outside the border. */
+.btn:focus-visible,
+.preset-card:focus-visible {
+  outline-offset: 3px;
+}
+
+/* Form controls: keep the ring tight so panels do not clip it. */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline-offset: 1px;
+}
+
+input[type="range"]:focus-visible {
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+input[type="color"]:focus-visible {
+  outline-offset: 3px;
+}
+
+/* Checkbox group inside a thumbnail: ring the label that holds it. */
+.thumb .cap label:focus-within {
+  outline: 3px solid var(--accent-2, #67e8f9);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Inline text links inside docs and cards. */
+.doc a:focus-visible,
+.card a:focus-visible,
+footer a:focus-visible,
+p a:focus-visible,
+li a:focus-visible {
+  border-radius: 4px;
+}
+
+/* Skip-link target receives programmatic focus; do not outline the whole page. */
+main#main:focus,
+main#main:focus-visible {
+  outline: none !important;
+}
+
+/* ---------- Touch targets (phones and any coarse pointer) ---------- */
+@media (max-width: 700px), (pointer: coarse) {
+  .btn,
+  button.btn,
+  a.btn,
+  .play-hud .btn.small,
+  nav.tabs a,
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  .preset-card,
+  .thumb .cap label,
+  .thumb .del {
+    min-height: 44px;
+  }
+
+  a.btn,
+  nav.tabs a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  input[type="color"],
+  .thumb .del,
+  #dockRestart,
+  #dockFs {
+    min-width: 44px;
+  }
+
+  /* Base mobile rule sets 34 px on sliders; keep the full 44 px touch height. */
+  .row input[type="range"],
+  input[type="range"] {
+    min-height: 44px;
+    touch-action: pan-y;
+  }
+
+  /* Base mobile rule sets 38 px on the header STOP button; STOP stays big. */
+  #topStop {
+    min-height: 44px;
+  }
+
+  .thumb .cap {
+    align-items: stretch;
+  }
+
+  .thumb .cap label {
+    padding-block: 8px;
+  }
+
+  .thumb .del {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* ---------- Reduce decorative motion (player canvas is untouched) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Decorative CSS loops that must stay still. */
+  .brand .orb,
+  .hero-art .swirl,
+  .hero-art .ring {
+    animation: none !important;
+  }
+}
+
+/* ---------- Higher contrast ---------- */
+@media (prefers-contrast: more) {
+  body {
+    color: #ffffff;
+  }
+
+  p,
+  li,
+  .lead {
+    color: #f7f5ff;
+  }
+
+  h1,
+  h2,
+  h3,
+  .row label {
+    color: #ffffff;
+  }
+
+  .muted,
+  .meta,
+  .play-tip,
+  .thumb .cap,
+  .preset-card span,
+  .preset-card .tagline,
+  .keycard .k span,
+  .vault-status,
+  footer {
+    color: #e9e6f7 !important;
+  }
+
+  a {
+    color: #a5f3ff;
+    text-decoration: underline;
+  }
+
+  .btn:not(.stop),
+  .preset-card,
+  .sect,
+  .card,
+  .modal,
+  .keycard .k,
+  .thumb,
+  .filebox,
+  .vault-status {
+    border-color: rgba(255, 255, 255, .72);
+  }
+
+  .topbar,
+  .sect,
+  .card,
+  .modal,
+  .keycard .k,
+  .preset-card,
+  .thumb,
+  .filebox,
+  .vault-status {
+    background-color: #0b0b15;
+  }
+
+  .btn:not(.stop):not(.primary) {
+    background-color: #1b1b2b;
+  }
+
+  .preset-card.active {
+    box-shadow: inset 0 0 0 2px #ffffff;
+  }
+
+  .notice {
+    border-color: #ffc2cf;
+    background-color: #2a0d16;
+    color: #ffffff;
+  }
+
+  /* Gradient headline text becomes solid white in high-contrast mode. */
+  .grad {
+    background: none !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+
+  /* Inputs need a clear edge in high-contrast mode. */
+  input,
+  select,
+  textarea {
+    border-color: rgba(255, 255, 255, .72);
+  }
+
+  :focus-visible {
+    outline-color: #ffffff;
+  }
+}

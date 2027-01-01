@@ -1,0 +1,754 @@
+/* As'ken Hypnosis — layout.css (Interface Designer)
+ * Structural override layer, loaded after the inline base CSS in index.html.
+ * Covers: header + tab navigation, page shell, home hero and card grid,
+ * guide/safety docs, footer, and responsive rules for PC and phone.
+ * Uses the shared token contract from tokens.css. Local spacing names are --lay-*.
+ * Only structural/visual layout lives here: buttons, inputs, panels, player
+ * internals and overlays are owned by components.css.
+ */
+
+:root {
+  --lay-gutter: 24px;
+  --lay-pad-x: 24px;
+  --lay-section-gap: 32px;
+}
+
+@supports (padding: clamp(1px, 2vw, 3px)) {
+  :root {
+    --lay-gutter: clamp(16px, 4vw, 32px);
+    /* Aligns the topbar content with the main container content on wide screens. */
+    --lay-pad-x: max(var(--lay-gutter), calc((100vw - var(--container, 1120px)) / 2 + var(--lay-gutter)));
+    --lay-section-gap: clamp(28px, 4vw, 48px);
+  }
+}
+
+/* ===== Header ===== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: var(--lay-pad-x);
+  padding-right: var(--lay-pad-x);
+  background: rgba(8, 6, 20, .86);
+  border-bottom: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2);
+  flex-wrap: nowrap;
+}
+
+@supports (padding: max(1px, 2px)) {
+  .topbar {
+    padding-top: max(12px, env(safe-area-inset-top));
+    padding-left: max(var(--lay-pad-x), env(safe-area-inset-left));
+    padding-right: max(var(--lay-pad-x), env(safe-area-inset-right));
+  }
+}
+
+.no-backdrop .topbar {
+  background: rgba(8, 6, 20, .97);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .topbar {
+    background: rgba(8, 6, 20, .97);
+  }
+}
+
+.brand {
+  grid-column: 1;
+  grid-row: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: var(--text);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+
+.brand .orb {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+}
+
+nav.tabs {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+nav.tabs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill, 999px);
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .15s ease, background-color .15s ease, box-shadow .15s ease;
+}
+
+nav.tabs a:hover {
+  color: var(--text);
+  background: rgba(155, 123, 255, .12);
+  text-decoration: none;
+}
+
+/* Plain fallback first (also used by .no-colormix), accent tint where supported. */
+nav.tabs a.active {
+  color: var(--text);
+  background: rgba(155, 123, 255, .16);
+  box-shadow: inset 0 0 0 1px rgba(155, 123, 255, .42);
+}
+
+@supports (background: color-mix(in srgb, red, blue)) {
+  nav.tabs a.active {
+    background: color-mix(in srgb, var(--tab-accent, #9b7bff) 16%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tab-accent, #9b7bff) 46%, transparent);
+  }
+}
+
+.no-colormix nav.tabs a.active {
+  background: rgba(155, 123, 255, .16);
+  box-shadow: inset 0 0 0 1px rgba(155, 123, 255, .42);
+}
+
+.top-right {
+  grid-column: 3;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  justify-self: end;
+  min-width: 0;
+}
+
+#topStop {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0 18px;
+  font-weight: 800;
+  letter-spacing: .06em;
+}
+
+/* Two-row header when 7 tabs + brand + status get tight (tablet and smaller laptops). */
+@media (max-width: 1240px) {
+  .topbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    gap: 6px 12px;
+    padding-bottom: 6px;
+  }
+
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 13px;
+    letter-spacing: .07em;
+  }
+
+  .top-right {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  nav.tabs {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 4px;
+    margin: 0 -6px;
+    padding: 0 6px 2px;
+  }
+
+  nav.tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  nav.tabs a {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 13px;
+    font-size: 13.5px;
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    gap: 4px 10px;
+    padding-top: max(6px, env(safe-area-inset-top));
+    padding-bottom: 6px;
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+  }
+
+  .brand {
+    gap: 8px;
+    font-size: 12px;
+    letter-spacing: .06em;
+  }
+
+  .brand .orb {
+    width: 22px;
+    height: 22px;
+  }
+
+  #topStop {
+    min-width: 78px;
+    min-height: 44px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  nav.tabs {
+    margin: 0 -4px;
+    padding: 0 4px 2px;
+  }
+}
+
+/* Keep page content clear of the sticky header if anything is anchor-targeted. */
+main [id] {
+  scroll-margin-top: 120px;
+}
+
+/* Hero center mark (replaces the old skull glyph). */
+.hero-art .hero-orb {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 27%;
+  height: 27%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #efe9ff 0%, #a78bfa 46%, #2a1e5c 100%);
+  box-shadow: 0 0 60px rgba(167, 139, 250, .5), inset 0 0 22px rgba(0, 0, 0, .35);
+}
+
+/* Fallbacks for older WebViews (classes set by compat.js). */
+html.no-gap .brand .orb { margin-right: 8px; }
+html.no-gap nav.tabs { gap: 0; }
+html.no-gap nav.tabs a + a { margin-left: 4px; }
+html.no-gap .top-right > * + * { margin-left: 10px; }
+html.no-gap .rowbtns > * { margin: 0 10px 10px 0; }
+html.no-aspect .hero-art { min-height: 280px; }
+@media (max-width: 880px) {
+  html.no-aspect .hero-art { min-height: 240px; }
+}
+
+/* ===== Page shell ===== */
+main {
+  width: 100%;
+  max-width: var(--container, 1120px);
+  margin: 0 auto;
+  padding: 24px var(--lay-gutter) 64px;
+  padding-top: clamp(24px, 4vw, 48px);
+  padding-bottom: calc(clamp(48px, 6vw, 80px) + env(safe-area-inset-bottom));
+  padding-left: max(var(--lay-gutter), env(safe-area-inset-left));
+  padding-right: max(var(--lay-gutter), env(safe-area-inset-right));
+}
+
+.page,
+.doc,
+.hero,
+.cards,
+.grid2 {
+  min-width: 0;
+}
+
+/* Subtle entrance without transform (keeps the fixed player stage safe). */
+@keyframes layoutPageIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.page.active {
+  animation: layoutPageIn .22s ease both;
+}
+
+/* Page headings, including existing inline font-size styles. */
+.page > h1,
+.page > .doc > h1 {
+  font-family: var(--font-display, var(--font-sans));
+  font-size: clamp(28px, 4vw, 42px) !important;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+  margin: 0 0 12px;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.page.active > h1:first-child,
+.page.active > .doc > h1:first-child {
+  text-shadow: none;
+}
+
+.page > h1 + .muted {
+  max-width: 70ch;
+  margin: 0 0 24px;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.rowbtns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* ===== Home ===== */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+  padding: clamp(8px, 2vw, 24px) 0 clamp(8px, 2vw, 16px);
+}
+
+.hero > * {
+  min-width: 0;
+}
+
+.hero > div:first-child {
+  max-width: 640px;
+}
+
+.hero .badge {
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-family: var(--font-display, var(--font-sans));
+  font-size: clamp(34px, 5.2vw, 60px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -.03em;
+  margin: 0 0 18px;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.hero .lead {
+  max-width: 56ch;
+  margin: 0;
+  font-size: clamp(16px, 1.5vw, 18.5px);
+  line-height: 1.6;
+  color: var(--text-2, var(--muted));
+}
+
+.hero .rowbtns {
+  margin-top: 24px;
+  gap: 12px;
+}
+
+.hero .muted {
+  max-width: 62ch;
+}
+
+/* Calm, product-style hero art: quieter rings, slow soft swirl, soft glow. */
+.hero-art {
+  position: relative;
+  justify-self: end;
+  width: min(100%, 440px);
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-lg, 24px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: radial-gradient(circle at 50% 46%, #17112f 0%, #0a0718 52%, #05040c 100%);
+  box-shadow: var(--shadow-md, 0 30px 80px rgba(0, 0, 0, .5));
+}
+
+.hero-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(60% 50% at 50% 100%, rgba(155, 123, 255, .16), transparent 70%);
+}
+
+.hero-art .swirl {
+  inset: 9%;
+  margin: 0;
+  opacity: .8;
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(155, 123, 255, .22) 80deg, transparent 160deg, rgba(34, 224, 255, .16) 240deg, transparent 320deg);
+  filter: blur(5px);
+  animation-duration: 28s;
+}
+
+.hero-art .ring {
+  border-width: 1px;
+  border-color: rgba(155, 123, 255, .34);
+  box-shadow: none;
+  animation: none;
+  opacity: .9;
+}
+
+.hero-art .ring.r2 {
+  border-color: rgba(34, 224, 255, .28);
+}
+
+.hero-art .ring.r3 {
+  border-color: rgba(255, 142, 203, .28);
+}
+
+.hero-art .ring.r4 {
+  border-style: dashed;
+  border-color: rgba(236, 232, 255, .22);
+}
+
+.hero-art .skull {
+  font-size: clamp(40px, 5vw, 58px);
+  opacity: .92;
+  filter: drop-shadow(0 0 26px rgba(200, 180, 255, .55));
+}
+
+.notice {
+  margin: 20px 0;
+}
+
+.hero + .notice {
+  margin: 24px 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.card {
+  min-width: 0;
+  background: var(--surface, var(--panel));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md, 16px);
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display, var(--font-sans));
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--text-2, var(--muted));
+}
+
+/* ===== Customize page grid (structure only) ===== */
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.grid2 > * { min-width: 0; }
+.grid2 {
+}
+
+/* ===== Guide / Safety docs ===== */
+.doc {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.doc h2 {
+  font-family: var(--font-display, var(--font-sans));
+  font-size: clamp(20px, 2.4vw, 25px);
+  line-height: 1.25;
+  letter-spacing: -.015em;
+  color: var(--text);
+  margin: 40px 0 12px;
+}
+
+.doc h2:first-of-type {
+  margin-top: 28px;
+}
+
+.doc p,
+.doc li {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--text-2, #ddd6f7);
+}
+
+.doc p {
+  margin: 0 0 14px;
+}
+
+.doc ul {
+  margin: 10px 0 20px;
+  padding-left: 22px;
+}
+
+.doc li {
+  margin: 8px 0;
+}
+
+.doc li::marker {
+  color: var(--tab-accent, var(--accent));
+}
+
+.doc a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(34, 224, 255, .45);
+}
+
+.doc a:hover {
+  text-decoration-color: currentColor;
+}
+
+.keycard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 12px;
+  margin: 16px 0 24px;
+}
+
+.keycard .k {
+  min-width: 0;
+  background: var(--surface, var(--panel));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md, 14px);
+  padding: 16px;
+}
+
+.keycard .k b {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 16px;
+  letter-spacing: .01em;
+  color: var(--text);
+}
+
+.keycard .k span {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.steps {
+  margin: 16px 0 24px;
+}
+
+.steps li {
+  padding: 12px 0 12px 44px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.steps li::before {
+  top: 12px;
+  width: 28px;
+  height: 28px;
+  font-size: 13px;
+}
+
+/* Player note under the stage. */
+.play-note {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+footer {
+  margin-top: 16px;
+  padding: 28px var(--lay-gutter) 32px;
+  padding-left: max(var(--lay-gutter), env(safe-area-inset-left));
+  padding-right: max(var(--lay-gutter), env(safe-area-inset-right));
+  padding-bottom: calc(32px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+/* ===== Responsive: tablet / small laptop ===== */
+@media (max-width: 1000px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 880px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero > div:first-child {
+    max-width: none;
+  }
+
+  .hero-art {
+    justify-self: center;
+    width: min(72vw, 320px);
+  }
+}
+
+@media (max-width: 820px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}
+
+/* ===== Responsive: phone ===== */
+@media (max-width: 700px) {
+  main {
+    padding: 20px 16px 52px;
+    padding-top: 20px;
+    padding-bottom: calc(52px + env(safe-area-inset-bottom));
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+
+  .page > h1,
+  .page > .doc > h1 {
+    margin-bottom: 8px;
+  }
+
+  .page > h1 + .muted {
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+
+  .hero {
+    gap: 24px;
+    padding-top: 4px;
+  }
+
+  .hero .badge {
+    margin-bottom: 14px;
+  }
+
+  .hero .rowbtns {
+    margin-top: 20px;
+    gap: 10px;
+  }
+
+  .hero-art {
+    width: min(68vw, 280px);
+    border-radius: var(--radius-lg, 20px);
+  }
+
+  .notice,
+  .hero + .notice {
+    margin: 18px 0;
+  }
+
+  .doc h2 {
+    margin: 32px 0 10px;
+  }
+
+  .doc h2:first-of-type {
+    margin-top: 24px;
+  }
+
+  .doc p,
+  .doc li {
+    font-size: 15px;
+    line-height: 1.68;
+  }
+
+  .keycard {
+    gap: 10px;
+    margin: 14px 0 20px;
+  }
+
+  .keycard .k {
+    padding: 14px;
+  }
+
+  .steps li {
+    padding: 11px 0 11px 40px;
+  }
+
+  .steps li::before {
+    top: 11px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .page > h1,
+  .page > .doc > h1 {
+    font-size: clamp(26px, 8vw, 34px) !important;
+  }
+
+  footer {
+    margin-top: 8px;
+    padding-top: 22px;
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+    font-size: 12px;
+  }
+}
+
+/* ===== Small phones (320-380px) ===== */
+@media (max-width: 380px) {
+  .brand {
+    letter-spacing: .04em;
+  }
+
+  nav.tabs a {
+    padding: 0 11px;
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 9.5vw, 40px);
+  }
+
+  .hero-art {
+    width: min(62vw, 250px);
+  }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="65%">
+      <stop offset="0" stop-color="#1c1240"/>
+      <stop offset="0.6" stop-color="#0b0818"/>
+      <stop offset="1" stop-color="#05040c"/>
+    </radialGradient>
+    <linearGradient id="ringA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b28cff"/>
+      <stop offset="0.55" stop-color="#22e0ff"/>
+      <stop offset="1" stop-color="#ff5d9e"/>
+    </linearGradient>
+    <linearGradient id="ringB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22e0ff"/>
+      <stop offset="1" stop-color="#9b7bff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b28cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9b7bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="262" r="190" fill="url(#glow)"/>
+  <!-- hypnotic rings -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="256" cy="262" r="196" stroke="url(#ringA)" stroke-width="10" stroke-dasharray="92 34" opacity="0.85" transform="rotate(-18 256 262)"/>
+    <circle cx="256" cy="262" r="160" stroke="url(#ringB)" stroke-width="9" stroke-dasharray="70 30" opacity="0.8" transform="rotate(22 256 262)"/>
+    <circle cx="256" cy="262" r="124" stroke="url(#ringA)" stroke-width="8" stroke-dasharray="54 26" opacity="0.8" transform="rotate(-40 256 262)"/>
+    <circle cx="256" cy="262" r="90" stroke="url(#ringB)" stroke-width="7" stroke-dasharray="40 22" opacity="0.85" transform="rotate(50 256 262)"/>
+  </g>
+  <!-- spiral arms -->
+  <g fill="none" stroke="url(#ringA)" stroke-width="7" stroke-linecap="round" opacity="0.9">
+    <path d="M256 262 C268 236 300 230 322 248 C352 272 350 320 314 342 C268 370 208 350 188 304"/>
+    <path d="M256 262 C244 288 212 294 190 276 C160 252 162 204 198 182 C244 154 304 174 324 220" opacity="0.65"/>
+  </g>
+  <!-- demon horns -->
+  <g fill="#9b7bff" opacity="0.95">
+    <path d="M182 118 C150 84 136 54 146 30 C176 46 204 76 218 106 Z"/>
+    <path d="M330 118 C362 84 376 54 366 30 C336 46 308 76 294 106 Z"/>
+  </g>
+  <path d="M192 110 C170 84 160 62 164 44" fill="none" stroke="#22e0ff" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M320 110 C342 84 352 62 348 44" fill="none" stroke="#22e0ff" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <!-- center eye -->
+  <g>
+    <path d="M196 262 Q256 208 316 262 Q256 316 196 262 Z" fill="#0a0718" stroke="#c9b0ff" stroke-width="7"/>
+    <circle cx="256" cy="262" r="30" fill="url(#ringB)"/>
+    <ellipse cx="256" cy="262" rx="9" ry="26" fill="#05040c"/>
+    <circle cx="246" cy="250" r="7" fill="#ffffff" opacity="0.85"/>
+  </g>
+</svg>
