@@ -22,6 +22,7 @@ For: adult (20), playing alone, private fantasy. No automatic safety governor wa
 - Suggestion with no end = a suggestion that may not end clean. State the exit.
 - Keep a small trigger log: cue, effect, scope, off phrase, review date.
 - Test the switch words while calm, before you need them.
+- Forever Mode (explicit request only): the ending becomes "forever, always on". Drop the decay clause and add daily reinforcement cues. Keep STOP and NORMAL as the override.
 
 ## Pacing
 - Start short: 5-10 min. Full form after 2-3 easy sessions. Then 15, 20, 30, 45, 60 min.
