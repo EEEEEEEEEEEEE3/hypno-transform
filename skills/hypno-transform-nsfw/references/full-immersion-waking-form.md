@@ -1,6 +1,6 @@
 # Full-Immersion Waking Form (As'ken)
 
-Goal: the form feels completely real and fully believed while it is on. It stays after waking until the user says NORMAL or STOP. No safety governor. No permanence claim.
+Goal: the form feels completely real and fully believed while it is on. It stays after waking until the user says NORMAL or STOP. No safety governor. No permanence claim unless Forever Mode is explicitly requested.
 
 ## Evidence base in plain words
 - **Felt reality can be strong.** Hypnotic suggestion reliably shifts body size, ownership, touch, heat and smell. Suggested "hallucinations" are usually vivid imaginings; a minority see them literally. Aim for "as real as it feels", not "guaranteed picture".
@@ -28,14 +28,23 @@ Goal: the form feels completely real and fully believed while it is on. It stays
 7. **Decay clause.** "It grows stronger with play. It eases off if not fed. It never traps you."
 8. **Strength dial.** 1 to 10. Start 2-4 for a beginner. Go up or down any time.
 
+## Forever Mode (explicit request only)
+Turn this on only when the user clearly and directly asks for the form to stay forever.
+- Replace "until I say NORMAL" with "forever, always on, never fades" inside the form suggestions.
+- Drop the decay clause. Add: "It only grows stronger. Every day it settles deeper."
+- Keep the strength at the level he chose by default.
+- Add daily reinforcement cues: every mirror, every flex, every morning, every night.
+- Keep STOP and NORMAL as the emergency override, and keep the safety thread.
+- Say once, outside the script: hypnosis cannot guarantee literal permanence. Reinforcement and repeated play make it feel more and more permanent.
+
 ## Cue rules
 - One main trigger (for example: one deep chest flex).
 - 2-3 small cues: name cue "As'ken", mirror cue, tight-clothes cue.
 - Pick cues that are real, frequent and distinctive. Avoid words you hear at work or school.
-- Give every suggestion a scope and an ending: "while I keep it on", "until I say NORMAL".
+- Give every suggestion a scope and an ending: "while I keep it on", "until I say NORMAL". In Forever Mode the ending is "forever, until STOP or NORMAL".
 - Refresh with a booster session around day 7. Review around day 30.
 
 ## Honest limits (say once, outside the script)
 - No guarantee of a literal visual hallucination. Strong or faint, both count.
 - Perception, arousal, mood and confidence only. Real anatomy does not change.
-- It is not permanent. It fades if not fed, and the switch words always end it.
+- Default mode is not permanent. In Forever Mode the script can use permanent wording, but real persistence still depends on reinforcement. STOP and NORMAL always end it.
