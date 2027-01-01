@@ -1,36 +1,39 @@
-# hypno-transform
+# As'ken Hypnosis website
 
-Private files for the As'ken adult (18+) self-hypnosis project. US units only.
+Adult (18+) self-hypnosis website for the As'ken / DemonCum private fantasy.
+Private fantasy only. No minors, real people, or non-consent.
 
-**Triggers:** `DemonCum` = full As'ken on at once (aloud or in mind). `As'ken` or one flex = on. Waking up = on (optional). `NORMAL` = form off. `STOP` = everything ends at once. STOP and NORMAL always work, even in Forever Mode.
+**This repository is public.** The source and its adult text are visible to anyone. To make it private, change the repository visibility in GitHub settings before you host it.
 
-## Main skills
-- `skills/hypno-transform/SKILL.md` — standard Grok skill.
-- `skills/hypno-transform-nsfw/SKILL.md` — NSFW Grok skill v5 (full immersion, waking form, Forever Mode, DemonCum trigger, consensual mind-break/obey flavor, trance-trouble fixes, Nimja 2-word rule, art-accurate As'ken). References linked inside.
+## Website source
 
-## Reference files (inside skills/hypno-transform-nsfw/)
-- `references/research-foundations.md` — evidence shortlist and 12 principles.
-- `references/induction-deepening-emergence.md` — inductions, deepeners, timing, wake-up.
-- `references/flash-list-and-script-craft.md` — wording rules, Nimja 2-word rules, flash timing.
-- `references/autism-first-timer.md` — autism and first-timer guide, pause plan, red flags.
-- `references/full-immersion-waking-form.md` — realness ladder, belief lines, cue rules, Forever Mode.
-- `references/safety-consent-aftercare.md` — stop words, limits, aftercare, device rules.
-- `references/hypnox-build-guide.md` — HypnoX build steps, text timing, flash limits.
-- `references/asken-art-notes-1.md` — seven-sins bed painting (red shorts, yellow M).
-- `references/asken-art-notes-2.md` — stat sheet (health 666%, 2 tons, IQ 42, EQ 49, trillions, etc.).
-- `references/asken-art-notes-3.md` — vertical bed painting (NO SPACE LEFT, VERY ANGRY, NOT FULLY HARD YET).
-- `assets/script-template.md` — fill-in full script.
-- `assets/flash-list-template.md` — 1-to-3-word flash list.
+The complete static website is in [`site/`](site):
 
-## Scripts
-- `scripts/asken-demoncum-master-script.md` — full read-aloud master script + why the mind pulls back + first-try 5-8 min version.
-- `scripts/asken-demoncum-behavior-script.md` — become and behave like As'ken + Behavior Field Guide + 21-day practice plan.
-- `scripts/asken-demoncum-flash-lists.md` — Nimja (max 2 words per frame) and HypnoX (1-3 words) lists with DemonCum trigger, wake-up and emergency blocks.
-- `scripts/asken-nimja-2word-flash-list.md` — older 2-word Nimja list.
-- `scripts/asken-5-minute-beginner-script.md` — short first-try script.
-- Local visual tool: `files/concentric-shapes.html` in the chat workspace (copy of Nimja visual 119; now preloaded with the DemonCum 2-word Nimja list).
+- `site/index.html` - one-page app (Home, Hypnosis, Customize, Community, Flash lists, Guide, Safety) with the inline base styles and main player script.
+- `site/css/` - design layer: tokens, layout, components, Community, VR, accessibility.
+- `site/js/` - modules: sound, FX, presets, tabs, private vault, Community, VR, accessibility, DuckDuckGo/old-WebView compatibility, PWA.
+- `site/sw.js`, `site/manifest.webmanifest`, icons - offline app shell and Add to Home Screen. Service worker cache: `asken-v8`.
+- `site/assets/` - built-in background pictures.
+- `site/community-presets.json` - featured Community looks (empty by default).
+- `site/art-manifest.json` - optional list of local art files you add next to `index.html`.
 
-## How Grok uses it
-1. Install the skill folder (or paste SKILL.md into Grok custom instructions).
-2. Grok reads SKILL.md first, then loads only the reference or asset file it needs.
-3. The user must grant Grok's GitHub access to this private repo so it can read the files.
+No build step, no server code, no external libraries or CDN links. All data (settings, saved art, community uploads) stays in the visitor's browser.
+
+## Host it
+
+Use any static host that allows adult content, and set its publish directory to `site`:
+
+- Build command: none
+- Publish / output directory: `site`
+- Entry page: `site/index.html`
+
+Use HTTPS so the service worker, offline mode and VR motion sensors work. There is no server gallery: Community uploads stay on the device and can be shared with `?preset=<code>#community` links.
+
+When you edit CSS or JS, bump the cache name in `site/sw.js` (for example `asken-v9`) so installed phones get the new files.
+
+## Notes
+
+- The site uses `noindex`, so it will not show in search results.
+- Freebuff Sites took the old deployment down because it does not allow adult content. The old Freebuff URL is offline.
+- VR mode is for phones that slide into a headset (Cardboard style), not standalone VR headsets.
+- See `AGENTS.md` for the project rules and checks.
