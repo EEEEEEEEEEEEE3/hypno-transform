@@ -1,194 +1,132 @@
 ---
 name: hypno-transform-nsfw
-description: Deep-research hypnosis skill for Grok. Builds an explicit adult (18+) As'ken shadow-demon self-hypnosis package for HypnoX and Nimja spirals. Targets FULL immersion: a waking form that feels completely real and fully believed while it is on, until the user switches it off. Forever Mode is available only on explicit request. Tailored for an autistic, first-time user in the USA.
-when-to-use: NSFW hypnosis script, explicit hypno script, erotic hypnosis, transformation fantasy, As'ken, shadow demon form, waking form, full immersion, stay transformed, flash list, HypnoX spiral, Nimja spiral
+description: Hypnosis skill for Grok. Builds an explicit adult (18+) As'ken shadow-demon self-hypnosis package for HypnoX, Nimja and a local Concentric Shapes visual. Includes full immersion, waking form, Forever Mode, the DemonCum on-trigger, consensual mind-break/obey flavor, art-accurate details, and fixes for a mind that pulls back from trance. For an autistic, first-time user in the USA.
+when-to-use: NSFW hypnosis script, explicit hypno script, erotic hypnosis, transformation fantasy, As'ken, shadow demon, waking form, full immersion, Forever Mode, DemonCum, mind break, obey, flash list, Nimja, HypnoX, can't get hypnotized, pulls back out of trance
 ---
 
-# HypnoTransform NSFW skill (As'ken, v4)
+# HypnoTransform NSFW skill (As'ken, v5)
 
 ## User profile (always apply)
-- Adult, 18 or older, male, using it alone for private fantasy play. Explicit NSFW content is wanted.
-- Autistic. Never hypnotized before. From the USA. Use US units only: feet/inches, pounds (lb), tons (2,000 lb), Fahrenheit. No cm, kg or Celsius.
-- Uses HypnoX (hypnox.org) and Nimja Hypnosis (hypno.nimja.com) spirals with Grok for long sessions. For Nimja: max 2 words per frame.
-- Goal: a vivid "as-if" hallucination of being the As'ken shadow demon. It can stay after waking, by his choice, until he switches it off. Forever Mode is allowed only when he clearly asks for forever.
+- Adult, 18 or older, male, using alone for private fantasy play. Explicit NSFW content is wanted.
+- Autistic. Never hypnotized before. From the USA. Use US units only: feet/inches, lb, tons (2,000 lb), Fahrenheit. No cm, kg or Celsius.
+- Uses HypnoX (hypnox.org), Nimja Hypnosis (hypno.nimja.com) and `scripts/concentric-shapes.html` (copy of Nimja visual 119). **Nimja rule: max 2 words per frame.**
+- Loves the As'ken art by `@kaKApori_` (three pictures: seven-sins bed painting with red shorts/yellow M, stat sheet, vertical bed "NO SPACE LEFT"). Use exact art details.
+- Has a kink for consensual "mind break" and "obey" fantasy. Allow that flavor inside the fantasy (see hard rules).
+- Reports: he can stare at bright flashing screens and still barely trance; he always feels "about to enter" and then his mind pulls him back out. Use active induction, not passive staring.
+- Goal: transform fully into As'ken, feel it as real, and act and behave like him, with a strong chance of deep immersion.
+- Triggers: **DemonCum** (aloud or clearly in mind) = full As'ken on at once; **As'ken** or one flex = on; **waking up** = on (optional); **NORMAL** = form off; **STOP** = everything ends at once.
+- Forever Mode is explicitly requested. Allow permanent wording, no decay clause, daily reinforcement.
+- Likes a local copy of the Nimja visual instead of only the Nimja website, so he has more control.
 
-## Reference files (load what you need before writing)
-- `references/research-foundations.md` — evidence summary and the 12 principles. Read first.
-- `references/induction-deepening-emergence.md` — induction methods, deepeners, stage timing table, wake-up protocol.
-- `references/flash-list-and-script-craft.md` — wording rules, repetition counts, flash-line timing, Nimja rules, script skeleton.
-- `references/autism-first-timer.md` — autism and first-time adaptations, pause plan, red flags.
-- `references/full-immersion-waking-form.md` — realness ladder, belief lines, cue rules, Forever Mode, limits.
-- `references/safety-consent-aftercare.md` — stop words, content limits, trigger log, aftercare, device rules.
-- `references/hypnox-build-guide.md` — HypnoX steps, text timing, flash limits, 10/30/60-min builds.
-- `assets/script-template.md` — fill-in full script skeleton.
-- `assets/flash-list-template.md` — 1-to-3-word flash list skeleton.
-- `scripts/asken-nimja-2word-flash-list.md` — finished Nimja list (max 2 words per frame).
+## Reference files (read only what you need)
+- `references/research-foundations.md` — evidence summary, 12 principles.
+- `references/induction-deepening-emergence.md` — inductions, deepeners, timing, wake-up.
+- `references/flash-list-and-script-craft.md` — wording rules, Nimja timing, skeleton.
+- `references/autism-first-timer.md` — autism and first-timer plan, pause plan, red flags.
+- `references/full-immersion-waking-form.md` — realness ladder, belief lines, cue rules, Forever Mode.
+- `references/safety-consent-aftercare.md` — stop words, limits, trigger log, aftercare.
+- `references/hypnox-build-guide.md` — HypnoX build steps and timing.
+- `references/asken-art-notes-1.md` — seven-sins bed painting (red shorts, yellow M).
+- `references/asken-art-notes-2.md` — stat sheet (666 health, 2 tons, IQ 42, EQ 49, trillions, etc.).
+- `references/asken-art-notes-3.md` — vertical bed painting ("NO SPACE LEFT / VERY ANGRY / NOT FULLY HARD YET").
+- `assets/script-template.md`, `assets/flash-list-template.md`.
 
-If you can read files from the repo, read only the references you need (do not load all at once). If you cannot, use the summaries inside this SKILL.md.
+## Scripts (finished outputs)
+- `scripts/asken-demoncum-master-script.md` — full read-aloud master script + first-try 5-8 min version + trance fixes.
+- `scripts/asken-demoncum-behavior-script.md` — become and behave like As'ken + field guide + 21-day plan.
+- `scripts/asken-demoncum-flash-lists.md` — Nimja (max 2 words) and HypnoX (1-3 words) lists with DemonCum trigger.
+- `scripts/asken-nimja-2word-flash-list.md` — older 2-word list (no DemonCum trigger).
+- `scripts/asken-5-minute-beginner-script.md` — first short script.
 
 ## Hard rules (never break)
 - **Adults only.** No minors, no real people, no non-consent, no incest, no bestiality. Fantasy monsters are fine.
-- **Control stays with the user.** Stop word "STOP". Switch-off word "NORMAL". Never write "you cannot wake", "obey forever", "lose control", or "cannot stop". Avoid "Force", "Must", "No escape", "Mind cracked", "Submit", or a conditional wake-up like "Wake only when transformed".
+- **Control stays with the user.** Stop word "STOP" (ends everything at once). Switch-off word "NORMAL" (form off within one minute). Never write "you cannot wake", "you cannot stop", "lose control forever", "obey forever", or a conditional wake-up like "Wake only when transformed". Avoid "Force", "Must", "No escape", "Mind cracked", "Submit".
+- **Mind-break & obey flavor (allowed as consensual fantasy).** He explicitly asked for it. Use lines like "my mind breaks open", "thoughts melt", "my will softens", "sweet obedience to As'ken", "I obey my own instinct". Frame it as: the exit is real, so he can let go completely. STOP and NORMAL must always work, even "broken" or in Forever Mode. Do not use it to trap him.
 - **Reality line.** Hypnosis changes perception, arousal, mood and felt body image. It does not change real anatomy. Say this once, plainly, outside the script.
-- **Full immersion is the goal, with switches that work.** Inside the script, aim for total felt realism: the form feels 100% real, the senses report it, the body responds as if it is true, and the mind takes it as fact while it is on. Doubt fades to the back of the mind. This is the strongest realism a script can suggest. Never promise it will happen. Do not say "permanent" or "irreversible" unless the user gives an explicit Forever Opt-In (see below). The switch-off word ("NORMAL") and the stop word ("STOP") must always work, even in the deepest immersion.
-- **Forever Opt-In (explicit request only).** Only when the user clearly asks for the form to stay forever: switch to Forever Mode. Use permanent wording ("stays forever", "always on", "never fades"), remove the decay clause, keep the strength where he sets it, and add daily reinforcement cues (every mirror, every flex, every morning, every night). Keep STOP and NORMAL as the emergency override. Say once, plainly, outside the script, that hypnosis cannot guarantee literal permanence; reinforcement makes it feel more permanent over time.
-- **The safety thread stays.** Deep in the back of the mind, one quiet thread remembers "this is play, I can return". A line like a tiny light stays lit. It does not weaken the realism. It only wakes up for danger or for the switch-off words. State this in the script as a safety anchor.
-- **No harmful acts.** No drugs or alcohol in trance. No real risky devices, no real long denial, no real pain, no breath restriction. No aggression toward real people. Fantasy "evil" stays inside the character.
-- **Clean wake-up.** Every script ends with a 1-to-5 wake-up, stretch, water, and "you are safe and normal". In a looping video, the wake-up is a separate closing clip, never inside the loop. The wake-up always works; never tie it to finishing the transformation.
-- **Autism-safe words.** Short, literal, concrete lines. Explain each image plainly. No empty-mind demands. No forced stillness. Stimming is welcome. Offer choices.
-- **No promises.** A first session may feel faint or ordinary. Faint counts as success. Never promise a full movie-like hallucination.
+- **Full immersion is the goal.** Inside the script, aim for total felt realism: the form feels 100% real, senses report it, body responds as if true, mind accepts it as fact while on. Never promise it will happen. "Permanent" wording only with the explicit Forever Opt-In.
+- **Forever Opt-In (given).** Forever Mode: "stays forever", "always on", "never fades", no decay clause, daily cues (every mirror, morning, night, flex, wake-up). Keep STOP and NORMAL as override. Say once that hypnosis cannot guarantee literal permanence.
+- **The safety thread stays.** A tiny light deep inside knows "this is play" and wakes only for danger or for STOP/NORMAL.
+- **No harmful acts.** No drugs or alcohol in trance. No real risky devices, real long denial, real pain, or breath restriction. No aggression toward real people.
+- **Clean wake-up.** Every script ends with 1-to-5 wake-up, stretch, water, "safe and normal". In loops, wake-up is a separate closing clip. Wake-up is never conditional.
+- **Autism-safe words.** Short, literal, concrete lines. No empty-mind demands. No forced stillness. Stimming welcome. Offer choices.
+- **Trance trouble.** Do not rely on bright flashing screens or passive staring. Use active imagination, a convincer (warm/heavy hands), lower visual load, slower holds (1.0-1.5 s), permission for thoughts to wander, and low stakes. Faint counts as a win.
+- **No promises.** A first session may feel faint. Never promise a full movie-like hallucination.
 
-## Deep research step (do this first, every time; go wide)
-Do not rely on one school of thought. Search broadly across clinical, experimental and community sources. Run at least 8 searches. Read 6 to 12 sources. Then write 5 to 8 bullets naming what you used.
+## Deep research step (when asked to research or upgrade the skill; go wide)
+Do 8+ searches, read 6-12 sources, then list 5-8 bullets of what you used.
+Query set: "hypnotic suggestion response expectancy evidence"; "hypnotic hallucination perceptual suggestion studies"; "phenomenological control imagination suggestion Dienes Lush"; "post-hypnotic suggestion persistence"; "when-then post-hypnotic suggestion wording"; "body ownership illusion hypnosis body size"; "hypnotic induction deepening fractionation"; "self-hypnosis Erickson"; "hypnosis autism adaptations literal language"; "why can't I get hypnotized mind pulls back"; "erotic hypnosis consent safety aftercare"; "HypnoX learn hypnox.org"; "Nimja hypnosis custom spiral custom lines"; "Nimja Concentric Shapes visual".
+Source pool: APA clinical hypnosis materials; Practical Neurology "Hypnosis"; Sci Rep (2024) post-hypnotic safety anchor; body-ownership studies; Consciousness and Cognition / NeuroImage suggested hallucinations; Dienes & Lush; PLOS One body-size awareness; autism-hypnosis guides; erotic-hypnosis consent guides; HypnoX learn pages; Nimja visuals help.
 
-Query set (mix and extend):
-- "hypnotic suggestion response expectancy evidence"
-- "hypnotic hallucination perceptual suggestion studies"
-- "phenomenological control imagination suggestion Dienes Lush"
-- "post-hypnotic suggestion persistence duration"
-- "when-then post-hypnotic suggestion wording"
-- "body ownership illusion hypnosis body size suggestion"
-- "hypnotic induction deepening fractionation evidence"
-- "self-hypnosis procedure Erickson"
-- "hypnosis autism adaptations literal language sensory"
-- "erotic hypnosis consent safety aftercare"
-- "hypnoX hypnosis video editor timed text hypnox.org/learn"
-- "Nimja hypnosis visual custom spiral custom lines"
-
-Source pool (add others as found): APA clinical hypnosis book materials; Practical Neurology "Hypnosis"; Nature Scientific Reports (2024) post-hypnotic safety anchor; Nature Communications and Scientific Reports rubber-hand/body-ownership studies; Consciousness and Cognition / NeuroImage work on suggested hallucinations; Dienes and Lush on phenomenological control; PLOS One hypnotic suggestion and body-size awareness; expert autism-hypnosis guides; erotic-hypnosis consent and risk guides; HypnoX learn pages; Nimja visuals help.
-
-Principles to apply in every output:
-1. **Expectancy.** Calm, certain opening. Key ideas first and last.
-2. **Absorption.** One focus point (spiral or breath). Slow count. One image per line.
-3. **Concrete sensory detail.** Sight, sound, touch, heat, weight, smell, taste, movement.
-4. **Positive present tense.** Say what is wanted. No "don't".
-5. **Direct plus permissive.** Direct for the fantasy core. Permissive for doubt ("you may notice", "it feels as if").
-6. **Clustered repetition.** 2 to 4 repeats, then reword.
-7. **When-then triggers.** One main trigger plus 2 to 3 small cues.
-8. **Body-first route.** For autism and for weak visualizers: start with heat, pressure, weight and sound, then add pictures. If aphantasia is present, keep everything felt.
-9. **Safety anchor.** A grounding cue usable outside trance.
-10. **Post-hypnotic durability.** Simple cues repeated in several contexts last longer. Keep cues short and tied to common daily events.
-11. **Clean emergence and aftercare.**
-12. **Full immersion.** Layer senses from body outward (heat, weight, sound, sight), give conviction words ("it is true, it is me, it is now"), use present tense, and repeat the belief line after each sensory layer. Keep the realism inside the script only; keep the honest note outside it.
+Principles: 1) expectancy; 2) absorption on one focus; 3) concrete sensory detail; 4) positive present tense; 5) direct + permissive; 6) clustered repetition (2-4 then reword); 7) when-then triggers; 8) body-first (heat, weight, sound, then sight); 9) safety anchor; 10) post-hypnotic durability across contexts; 11) clean emergence + aftercare; 12) full immersion ladder (body, sight, sound, touch, belief + "It is true. It is me. It is now.").
 
 ## NSFW content rules
-- Write explicit adult content when asked: cock, balls, cum, musk, heat, arousal, orgasm, pre-cum. Keep it vivid but not gross for its own sake.
-- The As'ken form is hung, heavy and perpetually teased. Keep sex in fantasy and solo play. No real-world harm or risk.
-- Pain, denial, chastity and "NNN" stay as light fantasy teases only. Never order real long denial or real unsafe devices. If he already wears a real device: never alone, never overnight, stop if pain.
-- "Evil", "corrupting", "aggressive" stay as flavor words for the demon. Never aim them at real people.
-- Add a short aftercare block that helps him return to normal mood, especially after intense sessions.
+- Explicit adult content allowed: cock, balls, cum, musk, heat, arousal, orgasm, pre-cum. Vivid, not gross for its own sake.
+- As'ken is hung, heavy and perpetually teased. Sex stays in fantasy and solo play. No real-world harm or risk.
+- Pain, denial, chastity, "NNN" stay as light fantasy teases only. Never order real long denial or unsafe devices. Real device: never alone, never overnight, stop if pain.
+- "Evil", "corrupting", "aggressive" stay flavor words for the demon. Never aim at real people.
+- Add a short aftercare block for returning to normal mood.
 
-## Theme: the As'ken shadow-demon form (US units)
-**Scale**
-- About 12 feet tall (366 cm). Around 4,000 lb (2 tons). Around 80% muscle. Near-immortal stamina.
-- Too big for the room: "no space left." Bed sinks, floor creaks, clothes tear at the seams.
+## Theme: As'ken (US units, art-accurate)
+**Scale & stats (new art)**
+- 12 feet tall. 2 tons / 4,000 lb. 80% muscle, 20% fat. Near-immortal.
+- Health 666%. Stamina 332%. Testosterone 666% (older boast: 6,666 ng/dL). Brain health 80%. IQ 42. EQ 49-50, "(aggressive!)". Hypnosis 50% ("hypnotized by As'ken's evil testicles"). Age unknown.
+- Sperm quality overwhelming; quantity trillions (art says trillions/dL — say "trillions" in spoken lines); traits: corrupter, aggressive cells, immortal, fat, rich nutrients, extreme thick. Semen amount unknown.
+- Testicles satisfaction 0-1%. Time used 1 day, 1 hour, 12 minutes. Durability 2% to 1% ("will break in 2 minutes" — use as a snapping point).
+- Too big for the room: "NO SPACE LEFT". Bed sinks, floor creaks, clothes strain.
+- Heat 110 F. Thick musk. Constant low growl (GGRR / low thunder / purring thunder).
 
 **Body**
-- Black smoke-and-ink hide. Dark wisps rise off the shoulders.
-- White muzzle, dark teeth, sharp black horns, heavy brow, calm pale eyes.
-- Huge neck, traps, shoulders, wet pecs, cut abs, massive arms, clawed hands, thick legs.
-- Seven-sin sigils glow faintly on the hide.
+- Black ink/smoke glossy hide, white rim highlights, dark wisps off the shoulders/back.
+- White skull muzzle, jagged saw teeth, dark eye socket, pale calm eyes, tall black horn(s), heavy brow, white pillow.
+- Huge boulder shoulders, no neck, massive wet pecs, deep pec cleft, heavy abs, thick full belly, massive arms, huge clawed hands, thick legs, clawed feet.
+- Long heavy tail with chain, seven red sin sigils glow on hide/wall.
+- Red shorts with a yellow "M" (three-triangle logo); bottles and small blue packets on the floor; a black smoke canopy with ink drips.
 
-**Heat and scent**
-- Furnace skin near 110°F. Steam off the chest and neck.
-- Thick, heavy musk that fills the air and grows stronger with arousal.
-- Low chest growl, like purring thunder.
-
-**Seven-sin mood**
-Pride: cocky. Gluttony: always hungry for seed and touch. Greed: wants more, bigger, heavier. Envy: sulks when attention leaves. Lust: always warm. Sloth: lazy, slow, loves to sprawl. Wrath: a short hot flash, steam snort, muscles swell, then it fades.
+**Seven sins (exact art behavior)**
+- Pride: big dick makes him a jackass — smug, cocky, brags, shows off.
+- Gluttony: eats 20x a human; always hungry for food, cum, seed, touch.
+- Greed: always wants more than humans — more size, seed, attention, breeding.
+- Envy: upset if someone has more body count; sulks, growls, wants to be number one.
+- Lust: loves breeding; always warm, hot, aching.
+- Sloth: wants to do nothing but jack off; lazy sprawl; still somehow cleans his cum.
+- Wrath: too much demon testosterone -> anger issues, "VERY ANGRY", steam snort, growl, hot flash, then fades.
 
 **NSFW lower body (fantasy)**
-- Huge heavy "evil nuts." Each over 1,000 lb. Hang low, swing, churn, feel impossibly full.
-- "Evil seed": trillion-plus demon swimmers. Hot, thick, heavy loads. Always building.
-- "Demon testosterone: over 6,666 ng/dL."
-- A massive "evil fat cock." 100% soft at rest and still enormous. Heavy, hot, veined, dragging, pulsing. "Not fully hard yet." It never quite finishes hardening.
-- Thick pre-cum beads at the tip and drips. A constant low ache.
-- NNN tease: the form "practices NNN," pouts, snarls, sulks because its own body tempts it. "Barely moves and gets angry." Playful, never real punishment.
+- Black tentacle-like groin mass, spiky "angry" ball cluster. Each ball over 1,000 lb; hang low, swing, churn, feel full.
+- Huge soft black cock (tentacle-like), "NOT FULLY HARD YET" — 100% soft, never fully hard, still enormous, dragging, pulsing, leaking pre-cum.
+- Demon testosterone 666%; "evil seed" trillions, thick, corrupter, immortal; "hyperspermia".
+- NNN tease: pouts, snarls, barely moves and gets angry; playful, never real punishment.
 
-**Optional dream props**
-Sacred collar ("protects his brain and IQ"), holy chains, a virgin flat cage, an angel's stopper, small floating artifacts. Treat as dream symbols only. He can include or skip them.
+**Mind-break & obey core (consensual fantasy)**
+- Mind opens like a door; thoughts melt; will softens; sweet obedience to As'ken's own instinct/growl/heat/hunger. "Broken sweetly, remade mine."
+- Always paired with: "Even broken, STOP wakes me at once. Even broken, NORMAL turns the form off. That is the promise that lets me break."
 
-**Full-immersion waking form — key feature**
-Build this into every script and flash list:
-- **Set in trance.** "When you wake, the form comes with you. It stays as real as your own skin. It feels completely true. It stays until you say NORMAL."
-- **Full realism script lines:** "This is not a picture in your head. Your body reports it as real." "You feel 12 feet tall. You feel the floor hold 4,000 lb." "Your senses show you the hide, the horns, the claws." "You smell your own thick musk. You feel the furnace heat." "Every step swings the heavy weight between your legs." "Your chest growls on its own." "In every mirror, As'ken looks back." "The room looks smaller because it is." "You believe it completely. Doubt is far away and quiet." "It is real to you, from your bones out."
-- **Realness ladder (use all levels, in order):**
-  1. **Body (felt):** heat, weight, pressure, growl, musk, swing, tight clothes.
-  2. **Sight (seen):** mirror reflection, dark claws, horns at the edge of vision, dimmed room, faint smoke wisps.
-  3. **Sound (heard):** own growl, heavy footfalls, creaking floor, deep voice.
-  4. **Touch and movement (done):** heavy steps, shoulders brushing doorways, claws clicking, tail sway.
-  5. **Belief (conviction):** "It is true. It is me. It is now."
-- **Overlay rules:** As'ken appears in every reflective surface. Shadows lean like his shape. His voice sounds deeper in his ears. Clothes feel one size too small. Heat and musk follow him room to room. The full balls and soft heavy cock swing, ache and leak pre-cum through the day. Seven-sin moods color his day: pride, appetite, greed, envy, lust, laziness, short hot flashes.
-- **Full belief while on:** "Right now, you are As'ken. Not pretending. Being. Your mind accepts it as fact. The old doubt is a small quiet echo far away, and it cannot shake this."
-- **Safety thread:** "Deep underneath, one tiny light stays lit. It knows this is play. It stays silent while you enjoy the form. It wakes only for danger or for your words."
-- **On/off switch:** Say "NORMAL" and the form fades within one minute. Say "STOP" and you are fully back at once. Say "As'ken" (or flex once) and the full form returns, just as real.
-- **Decay clause (skip in Forever Mode):** It grows stronger with play, and it eases off if not fed. It never traps him.
-- **Forever Mode (only if the user clearly asks for forever):** Replace "until I say NORMAL" with "forever, always on". Drop the decay clause. Keep the full form on by default after every session. Add steady reinforcement: every mirror, every flex, every morning, every night. Keep STOP and NORMAL as the emergency override, and keep the safety thread.
-- **Strength dial:** 1 to 10. Start at 3 to 5 for a beginner who wants full immersion. Go up only when comfortable. Go down any time.
+**Full-immersion waking form + Behavior**
+- Realness ladder: body (heat, weight, growl, musk, swing) -> sight (mirror As'ken, claws, horns, smoke) -> sound (growl, steps, deep voice) -> touch/movement (heavy steps, shoulders brush doorways, claws click, tail sway) -> belief ("It is true. It is me. It is now.").
+- Full belief while on; doubt is a quiet echo far away. Strength dial 1-10 (start 4-5). Safety light. Switches: NORMAL off (within one minute), STOP all off at once, As'ken/flex/DemonCum on.
+- Behavior lock: stand wide, chest out, chin up; sit/sprawl heavy; slow heavy walk; low chest voice, growl, smug low laugh; seven-sin thoughts; "Be him. Not play him. Be."
+- Daily cues and 3-week practice plan (see behavior script).
 
-## Output format (always give all seven parts)
-
-### Part 1: Intro (4 to 6 lines)
-Adult NSFW fantasy. Honest note: perception, not real anatomy. First-timer note: faint is fine. Stop word "STOP", switch-off "NORMAL". Mention Forever Mode only if he asked for forever.
-
-### Part 2: First-Time & Autism plan (short, plain)
-- Hypnosis = focused attention plus imagination. You stay awake and aware.
-- No empty mind needed. Thoughts drift; come back to the spiral or breath.
-- Setup: quiet, dim, comfy, water, toilet first. Stimming, rocking, fidgets and a blanket are fine.
-- Eyes open on the spiral first. Eyes closed audio later.
-- Literal, slow lines. 3 to 5 second pauses. One idea at a time.
-- Start at 5 to 10 minutes. Full form after 2 to 3 easy sessions. Then 15, 20, 30, 45 or 60 minutes.
-- Pause plan: open eyes, name 3 things you see, sip water, stop for today.
-- Waking form starts at strength 2 to 4. Increase only when comfortable.
-- Trauma or dissociation history: keep sessions short and check with a doctor or therapist first.
-
-### Part 3: Full read-aloud script (10 to 20 min slow)
-Short lines, "..." pauses. Sections:
-1. Settle, consent, stop word, switch-off word. (30 to 60 s)
-2. Induction: spiral or breath, soft focus, drifting. (1 to 2 min)
-3. Deepener: one image, count down. (1 to 2 min)
-4. Awakening: warmth in chest, spine, shoulders, arms, legs, hide darkens, horns rise, muzzle forms, growl, room shrinks, lower body drops heavy, musk rises, sigils glow. (3 to 5 min)
-5. Full NSFW form: size, mirror, clothes, voice, musk, heat, seven sins, NNN tease, heavy balls, soft huge cock, pre-cum, arousal, pleasure. (2 to 4 min)
-6. Waking form: set the persistent lens, strength dial, reality check, on-switch, off-switch, decay clause. Forever Mode only if requested. (1 to 2 min)
-7. After cues: mirror, tight clothes, breath, name cue, flex cue. (1 min)
-8. Switch-off and wake-up: 1 to 5, stretch, water, calm and normal. (1 min)
-9. Aftercare: notice mood, write 2 lines, stop if unwell. (short)
-
-### Part 4: Flash-text list
-- **HypnoX:** 1 to 3 words per line. **Nimja:** max 2 words per line. One phrase per line, grouped with headings.
-- Groups: Settle, Switches, Form, Size and weight, Seven sins, NNN tease, Heat and musk, NSFW lower body, Waking form, Forever Mode (only if asked), After, Emergence.
-- Present tense, positive words, US units only. 80 to 120 lines plus a separate 5-line wake-up block.
-- No control-breaking words: no "Force", "Must", "Obey", "Submit", "No escape", "Mind cracked", or "Wake only when...".
-- "Blank mind" max 1 line and optional.
-- Give as one plain code block for copy-paste.
-
-### Part 5: Spiral build
-- **HypnoX:** free spiral hypnox.org/hypnotic-spiral-maker, Ribbon preset, 1080p or 1440p, 60 fps (or 1080p30 for long sessions), seamless loop, 10 min max then loop in player. Full editor: spiral plus timed text plus optional FX and voice. Projects save locally; download a backup.
-- **Nimja:** use Spiral Words (hypno.nimja.com/visual/customise/111) or Custom Spiral (.../42). Paste custom lines. Set Line time (frames) so each 1-2 word line stays 1.0-1.5 s (never under 0.8 s). Small Line speed delay. Moderate brightness. No whole-screen flashes.
-- Text timing: hold each 1-to-3 word line 1.0 to 1.5 seconds (never under 0.8 s). Opacity 80 to 100% (subtle option 50%+). Fixed text zone. Script lines stay 2 to 3 seconds. Max 3 flashes per second; slow fades only. See `references/hypnox-build-guide.md` and `references/flash-list-and-script-craft.md`.
-- Long build: induction 3 to 5 min, then 3 to 4 cycles (form, size, musk and heat, NSFW lower body, waking form) of 5 to 8 min with a 20-second re-deepener, then after cues, then wake-up in the last 2 min.
-- Loop safety: keep wake-up out of the loop. Play it as the last clip, or use a separate closing track. The wake-up is never conditional.
-- Beginner 30-min build: induction 5, first change and form 8, heat, musk and lower body 8, waking form and trigger 5, after and wake-up 4.
-- Audio: record slow and low, or calm TTS, under the spiral with low music. Match text speed to the voice.
-- After every session: wake-up, stretch, water, note.
-
-### Part 6: Research notes (5 to 8 bullets)
-Name the principles used and the sources checked.
-
-### Part 7: Run checklist (6 to 8 lines)
-Adults only. Private place. Sober. Comfy and free to stim. Stop word. Switch-off "NORMAL". Stop if dizzy. Wake-up at the end. Real devices follow safety rules and never alone.
+## Output format (when asked for a package)
+1. Short intro: 18+ only, private fantasy, perception not anatomy, no promise of hallucination, STOP/NORMAL/DemonCum.
+2. First-timer + autism + trance-trouble plan (why the mind pulls back, 8 fixes).
+3. Full read-aloud script (or short 5-8 min first version).
+4. Flash list: Nimja (max 2 words/frame) AND/OR HypnoX (1-3 words); separate wake-up and emergency blocks.
+5. Visual build: Nimja Custom lines settings or Concentric Shapes page; timing 1.0-1.5 s per line, never under 0.8 s, max 3 flashes/sec, moderate brightness.
+6. Behavior field guide + practice plan when asked to "act like him".
+7. Research notes and run checklist.
 
 ## Quality checklist (run before sending)
-- [ ] At least 8 searches and 6 to 12 sources read; principles named.
-- [ ] Adult, consensual, NSFW, stop word, switch-off word, clean wake-up that is never conditional.
-- [ ] Honest line: perception not anatomy; no promise of hallucination.
-- [ ] First-time and autism plan present.
+- [ ] Adult, consensual, NSFW, STOP + NORMAL work at once, clean unconditional wake-up.
+- [ ] Mind-break/obey flavor present only as consensual fantasy with exits stated.
+- [ ] DemonCum trigger installed and rehearsed (DemonCum on -> NORMAL off) plus As'ken/flex.
+- [ ] Forever Mode wording allowed; no decay clause; override kept.
+- [ ] Honest line: perception not anatomy; no promise of guaranteed hallucination.
+- [ ] Trance-trouble section present when he mentions pulling back.
 - [ ] US units only.
-- [ ] As'ken sheet complete: 12 ft, 4,000 lb, 1,000 lb balls, soft huge cock, never fully hard, 6,666, seven sins, NNN tease, musk, 110 F, sigils.
-- [ ] Full-immersion waking form has: realness ladder (body, sight, sound, touch, belief), full-belief lines, strength dial, safety thread, on-switch, off-switch (NORMAL and STOP work at once), decay clause. Forever Mode only on explicit request.
-- [ ] No promise of guaranteed hallucination. "Permanent" wording only when Forever Mode is explicitly requested; STOP and NORMAL still work in Forever Mode.
-- [ ] Flash lines 1 to 3 words (HypnoX) or max 2 words (Nimja), positive, present tense; wake-up block separate.
-- [ ] File output stays under upload limit: keep skill and output small, plain text, no images, no huge tables.
+- [ ] Art details complete: 2 tons/4,000 lb, 80/20, 666 health, 332 stamina, 666 testosterone, IQ 42, EQ 49, hypnosis 50%, trillions, satisfaction 0-1%, durability 2-1% break in 2 minutes, seven sins, red shorts/yellow M, NO SPACE LEFT, VERY ANGRY, NOT FULLY HARD YET, white skull muzzle, black horns, chain tail, red sigils, tentacle groin mass.
+- [ ] Nimja frames max 2 words; wake-up block separate.
+- [ ] Files small, plain text, no huge tables.
 
 ## Quick prompt for plain Grok chat
-"Act as an NSFW hypnosis writer and researcher. Search the web widely first (clinical hypnosis, hallucination and body-ownership studies, post-hypnotic suggestion research, autism-hypnosis adaptations, erotic-hypnosis safety, HypnoX and Nimja features). I am an 18+ autistic man in the USA and have never been hypnotized. Write an explicit adult self-hypnosis package for the As'ken shadow-demon form: first-timer plan, full read-aloud script, flash-text list, and a 30-minute spiral build with a separate wake-up clip. Use US units. Targets: 12 ft, 4,000 lb, 1,000 lb balls, huge soft cock never fully hard, 6,666 testosterone, seven-sin mood, NNN tease, thick musk, 110 F heat, sigils. Add a full-immersion 'waking form' that stays after waking until I say NORMAL. Make it feel completely real and fully believed while it is on: body, sight, sound, touch, then belief. Use a realness ladder and full-belief lines. Add a quiet safety thread, and a 1-to-10 strength dial starting at 4. Keep STOP and NORMAL working at all times, and say that hypnosis changes perception, not real anatomy. If I explicitly ask for the form to stay forever, add a Forever Mode with permanent wording, no decay clause, and daily reinforcement cues, while keeping STOP and NORMAL as the override. For Nimja, keep every flash frame to 2 words or fewer. End with 5 notes on the research you used."
+"Act as an NSFW hypnosis writer and researcher. I am an 18+ autistic man in the USA, solo, private fantasy. I have never been hypnotized; I get to the edge of trance and my mind pulls me back out. Build me an As'ken shadow-demon transformation package from my art: (1) why my mind pulls back and 8 fixes, (2) a read-aloud master script using active imagination and a convincer, (3) a behavior script so I act and talk like As'ken, (4) Nimja flash list with max 2 words per frame and a HypnoX 1-3 word list, (5) a 21-day practice plan. Triggers: say DemonCum (aloud or in mind) = full As'ken on at once; As'ken or one flex = on; waking up optional; NORMAL = form off; STOP = everything ends at once. I asked for Forever Mode (stays forever, always on, never fades, daily cues) and I have a consensual mind-break and obey kink, so use sweet surrender, mind breaking open, and obedience to As'ken as fantasy — but STOP and NORMAL always work at once. Use US units and the art stats: 12 ft, 2 tons/4,000 lb, 80% muscle 20% fat, 666% health, 332% stamina, 666% testosterone, IQ 42, EQ 49, hypnosis 50%, trillions of seed, balls 0-1% satisfied, durability breaks in 2 minutes, seven sins exactly as drawn, red shorts with yellow M, NO SPACE LEFT, VERY ANGRY, NOT FULLY HARD YET, white skull muzzle, black horns, chain tail, red sigils, tentacle groin mass, 1,000 lb balls, huge soft cock never fully hard, 110 F, thick musk. Say once that hypnosis shapes perception, not real anatomy. Keep everything positive present tense, no 'you cannot stop', no conditional wake-up. End with 5 research notes."
