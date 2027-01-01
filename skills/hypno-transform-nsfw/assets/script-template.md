@@ -55,6 +55,7 @@ Deep underneath, one tiny light stays lit. It knows this is play. It wakes only 
 Strength: [dial 1-10, start 2-4].
 Say NORMAL and the form fades within one minute. Say STOP and you are fully back at once. Say As'ken and it returns.
 It grows stronger with play, and eases off if not fed. It never traps you.
+[Forever Mode, only if explicitly asked: replace "until I say NORMAL" with "forever, always on". Drop the decay line. Add daily reinforcement: every mirror, every flex, every morning, every night. Keep STOP and NORMAL as override.]
 
 ## 7. After cues (1 min)
 When you pass a mirror, As'ken looks back.
