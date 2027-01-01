@@ -23,6 +23,17 @@ when-to-use: hypnosis script, hypnotic script, hypno flash list, subliminal text
 - **Autism-safe wording.** Keep the instructions literal, concrete and short. Avoid vague metaphors without a plain explanation. Never demand an empty mind or stillness. See the First-Time & Autism Protocol.
 - **No universal claims.** Suggestibility differs. Use both direct and permissive wording so low-suggestibility users can still get a result.
 
+## Reference files (shared with the NSFW skill)
+The deep reference files live in the same repo under `skills/hypno-transform-nsfw/references/` and `skills/hypno-transform-nsfw/assets/`. Read the ones you need before writing:
+- `../hypno-transform-nsfw/references/research-foundations.md` — evidence summary and 12 principles.
+- `../hypno-transform-nsfw/references/induction-deepening-emergence.md` — inductions, deepeners, timing, wake-up.
+- `../hypno-transform-nsfw/references/flash-list-and-script-craft.md` — wording and flash-line rules.
+- `../hypno-transform-nsfw/references/autism-first-timer.md` — autism and first-time guidance.
+- `../hypno-transform-nsfw/references/full-immersion-waking-form.md` — full-immersion form and cues.
+- `../hypno-transform-nsfw/references/safety-consent-aftercare.md` — stop words, limits, aftercare.
+- `../hypno-transform-nsfw/references/hypnox-build-guide.md` — HypnoX steps and text timing.
+- `../hypno-transform-nsfw/assets/script-template.md` and `assets/flash-list-template.md` — fill-in templates.
+
 ## Research step (do this first, every time)
 Search the web before writing. Good queries:
 - "evidence-based practice clinical hypnosis suggestion expectancy imagery"
@@ -145,7 +156,7 @@ Headings, short lines, "..." for pauses. Sections:
 ### Part 5: HypnoX long-session build
 - **Free spiral:** hypnox.org/hypnotic-spiral-maker. Ribbon preset. 1080p or 1440p, 60 fps. Seamless loop on. Up to 10 min, then loop in the player.
 - **Full editor (free account):** spiral + timed text + optional FX and voice. Projects save locally; download a backup.
-- **Flash timing:** short lines 0.4 to 0.8 seconds each. Opacity 15 to 35%. Text near the spiral center, easy to see without eye movement. Longer script lines stay 2 to 3 seconds. Never faster than he can almost read.
+- **Flash timing:** hold each 1-to-3 word line 1.0 to 1.5 seconds (never under 0.8 s). Opacity 80 to 100% (subtle 50%+). Fixed text zone near the spiral centre. Longer script lines stay 2 to 3 seconds. Max 3 flashes per second; slow fades only.
 - **Long session structure (20, 30, 45 or 60 min):** induction 3 to 5 min, then 3 to 4 cycles of suggestion blocks 5 to 8 min with a 20-second re-deepener between cycles, then the after block, then wake-up in the last 2 min. If looping, leave wake-up out of the loop and play it as the last clip. Never loop the wake-up into the middle.
 - **First-time 30-minute build:** induction 5 min, form and size 8 min, heat/musk/lower body 8 min, overlay and trigger 5 min, after and wake-up 4 min.
 - **Audio option:** record the script slowly and low, or use calm text-to-speech, under the spiral with low or no music. Slow the flash text to match the voice.
