@@ -1,0 +1,31 @@
+name: Import website source
+on:
+  push:
+    paths:
+      - '.github/workflows/import-site.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify archive
+        run: |
+          curl -fsSL --retry 5 --retry-delay 3 -o /tmp/site.enc "https://tmpfiles.org/dl/1798847372.5f53b714ce35cfb8/wzeIerpQTgY4/asken-site.enc"
+          echo "6cbca44fec378de09c1afa7081b40bd22e5554e7c636e41438b0670f7f9f2125  /tmp/site.enc" | sha256sum -c -
+      - name: Decrypt and unpack into site/
+        run: |
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in /tmp/site.enc -out /tmp/site.tgz -pass pass:40f6d0053bbd8289e5ab6c1b37ec967d
+          tar -xzf /tmp/site.tgz
+          ls -la site
+      - name: Commit website source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          git commit -m "Add updated website source (clean redesign, Community tab, VR mode, DuckDuckGo support)"
+          git push
